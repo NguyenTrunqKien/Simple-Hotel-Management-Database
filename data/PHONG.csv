@@ -1,0 +1,501 @@
+﻿MaPhong,LoaiPhong,GiaPhong,TrangThai
+P001,Deluxe,2500000,Da thue
+P002,Deluxe,1200000,Da thue
+P003,Deluxe,1200000,Da thue
+P004,VIP,2500000,Da thue
+P005,VIP,500000,Da thue
+P006,Standard,1200000,Da thue
+P007,Standard,750000,Da thue
+P008,Standard,2500000,Trong
+P009,VIP,500000,Da thue
+P010,Standard,500000,Trong
+P011,Deluxe,500000,Trong
+P012,Deluxe,2500000,Da thue
+P013,Deluxe,750000,Da thue
+P014,VIP,750000,Da thue
+P015,VIP,2500000,Da thue
+P016,Deluxe,2500000,Da thue
+P017,Deluxe,500000,Trong
+P018,VIP,500000,Trong
+P019,Standard,500000,Trong
+P020,Standard,750000,Da thue
+P021,Deluxe,1200000,Trong
+P022,Deluxe,1200000,Da thue
+P023,Standard,500000,Da thue
+P024,Standard,2500000,Da thue
+P025,VIP,500000,Da thue
+P026,Deluxe,1200000,Trong
+P027,VIP,2500000,Trong
+P028,Standard,1200000,Da thue
+P029,Standard,500000,Trong
+P030,VIP,500000,Trong
+P031,Standard,2500000,Trong
+P032,Standard,750000,Da thue
+P033,VIP,2500000,Da thue
+P034,Standard,1200000,Da thue
+P035,VIP,1200000,Da thue
+P036,Standard,2500000,Trong
+P037,Standard,750000,Da thue
+P038,Standard,750000,Da thue
+P039,Deluxe,750000,Trong
+P040,Standard,750000,Da thue
+P041,Standard,500000,Trong
+P042,Deluxe,2500000,Da thue
+P043,Standard,1200000,Da thue
+P044,Deluxe,2500000,Trong
+P045,Standard,2500000,Trong
+P046,VIP,750000,Trong
+P047,VIP,2500000,Trong
+P048,Standard,2500000,Da thue
+P049,Deluxe,500000,Trong
+P050,Standard,2500000,Da thue
+P051,Standard,500000,Trong
+P052,VIP,750000,Trong
+P053,VIP,750000,Da thue
+P054,Standard,750000,Da thue
+P055,Standard,2500000,Da thue
+P056,Standard,500000,Da thue
+P057,VIP,750000,Da thue
+P058,Standard,2500000,Trong
+P059,Deluxe,2500000,Da thue
+P060,Standard,500000,Da thue
+P061,Standard,500000,Da thue
+P062,Standard,750000,Trong
+P063,Standard,500000,Trong
+P064,VIP,1200000,Da thue
+P065,Standard,750000,Trong
+P066,VIP,2500000,Trong
+P067,Deluxe,1200000,Da thue
+P068,VIP,1200000,Trong
+P069,Deluxe,500000,Trong
+P070,Deluxe,750000,Trong
+P071,Standard,1200000,Trong
+P072,Deluxe,1200000,Da thue
+P073,VIP,750000,Trong
+P074,Deluxe,750000,Da thue
+P075,Deluxe,1200000,Da thue
+P076,Standard,750000,Da thue
+P077,VIP,750000,Trong
+P078,VIP,500000,Da thue
+P079,Deluxe,500000,Trong
+P080,Standard,1200000,Trong
+P081,Standard,750000,Trong
+P082,VIP,1200000,Da thue
+P083,VIP,500000,Da thue
+P084,Standard,750000,Trong
+P085,VIP,500000,Da thue
+P086,VIP,750000,Da thue
+P087,Standard,750000,Da thue
+P088,Deluxe,750000,Da thue
+P089,Standard,750000,Trong
+P090,VIP,750000,Da thue
+P091,Standard,1200000,Trong
+P092,VIP,500000,Trong
+P093,Deluxe,500000,Trong
+P094,Deluxe,2500000,Da thue
+P095,Standard,500000,Trong
+P096,Deluxe,500000,Da thue
+P097,VIP,2500000,Trong
+P098,Deluxe,1200000,Da thue
+P099,Deluxe,750000,Trong
+P100,Standard,500000,Da thue
+P101,Standard,2500000,Trong
+P102,Standard,750000,Da thue
+P103,Standard,500000,Trong
+P104,Deluxe,2500000,Trong
+P105,Deluxe,1200000,Da thue
+P106,VIP,1200000,Da thue
+P107,Standard,500000,Trong
+P108,Standard,2500000,Trong
+P109,VIP,1200000,Da thue
+P110,VIP,2500000,Da thue
+P111,Deluxe,1200000,Da thue
+P112,Standard,500000,Trong
+P113,Deluxe,750000,Trong
+P114,Standard,750000,Da thue
+P115,Deluxe,500000,Da thue
+P116,Standard,500000,Da thue
+P117,Standard,500000,Trong
+P118,Deluxe,2500000,Da thue
+P119,Deluxe,2500000,Da thue
+P120,VIP,500000,Trong
+P121,Deluxe,1200000,Trong
+P122,Standard,2500000,Trong
+P123,VIP,500000,Da thue
+P124,VIP,750000,Da thue
+P125,Standard,2500000,Trong
+P126,Deluxe,500000,Trong
+P127,Standard,500000,Da thue
+P128,Standard,500000,Trong
+P129,Standard,2500000,Da thue
+P130,VIP,500000,Trong
+P131,Standard,500000,Da thue
+P132,Standard,2500000,Trong
+P133,Standard,2500000,Trong
+P134,Deluxe,750000,Trong
+P135,VIP,1200000,Trong
+P136,Deluxe,500000,Trong
+P137,Deluxe,500000,Trong
+P138,Standard,1200000,Trong
+P139,Deluxe,500000,Trong
+P140,Deluxe,1200000,Da thue
+P141,Standard,1200000,Trong
+P142,VIP,500000,Da thue
+P143,VIP,1200000,Trong
+P144,Deluxe,500000,Da thue
+P145,Deluxe,1200000,Da thue
+P146,VIP,2500000,Da thue
+P147,Standard,1200000,Trong
+P148,VIP,1200000,Trong
+P149,Deluxe,1200000,Da thue
+P150,VIP,750000,Trong
+P151,Standard,750000,Da thue
+P152,Deluxe,500000,Da thue
+P153,Deluxe,750000,Da thue
+P154,Standard,2500000,Trong
+P155,VIP,1200000,Da thue
+P156,Standard,750000,Trong
+P157,VIP,750000,Trong
+P158,VIP,2500000,Trong
+P159,Deluxe,1200000,Trong
+P160,VIP,500000,Da thue
+P161,Deluxe,750000,Da thue
+P162,Deluxe,500000,Da thue
+P163,Deluxe,500000,Trong
+P164,Deluxe,750000,Trong
+P165,Standard,500000,Da thue
+P166,VIP,2500000,Trong
+P167,VIP,2500000,Trong
+P168,Deluxe,1200000,Da thue
+P169,Deluxe,1200000,Da thue
+P170,VIP,2500000,Da thue
+P171,Deluxe,500000,Trong
+P172,VIP,750000,Da thue
+P173,Standard,1200000,Da thue
+P174,Standard,500000,Trong
+P175,Standard,2500000,Trong
+P176,VIP,750000,Trong
+P177,VIP,500000,Trong
+P178,VIP,750000,Da thue
+P179,VIP,2500000,Trong
+P180,VIP,2500000,Da thue
+P181,Standard,2500000,Trong
+P182,Deluxe,750000,Da thue
+P183,VIP,2500000,Trong
+P184,Standard,500000,Da thue
+P185,Deluxe,500000,Da thue
+P186,Deluxe,500000,Trong
+P187,Deluxe,1200000,Trong
+P188,Standard,2500000,Da thue
+P189,VIP,500000,Trong
+P190,VIP,2500000,Da thue
+P191,VIP,1200000,Da thue
+P192,Standard,500000,Da thue
+P193,VIP,750000,Da thue
+P194,Deluxe,750000,Da thue
+P195,Standard,500000,Trong
+P196,Standard,750000,Trong
+P197,Standard,2500000,Da thue
+P198,VIP,2500000,Trong
+P199,Standard,750000,Trong
+P200,Deluxe,1200000,Da thue
+P201,Standard,750000,Da thue
+P202,Deluxe,500000,Trong
+P203,Standard,750000,Trong
+P204,VIP,750000,Trong
+P205,VIP,750000,Da thue
+P206,Standard,2500000,Trong
+P207,Deluxe,2500000,Trong
+P208,VIP,750000,Trong
+P209,Deluxe,750000,Da thue
+P210,Standard,2500000,Trong
+P211,VIP,2500000,Trong
+P212,Standard,1200000,Da thue
+P213,Deluxe,1200000,Da thue
+P214,Standard,2500000,Da thue
+P215,VIP,1200000,Trong
+P216,Deluxe,750000,Trong
+P217,Deluxe,500000,Da thue
+P218,VIP,750000,Trong
+P219,VIP,750000,Trong
+P220,Standard,750000,Da thue
+P221,Deluxe,2500000,Trong
+P222,VIP,750000,Da thue
+P223,Deluxe,1200000,Trong
+P224,Deluxe,500000,Da thue
+P225,Standard,1200000,Da thue
+P226,VIP,500000,Da thue
+P227,Standard,2500000,Da thue
+P228,Deluxe,1200000,Da thue
+P229,Deluxe,1200000,Trong
+P230,Deluxe,500000,Trong
+P231,VIP,500000,Trong
+P232,Deluxe,1200000,Trong
+P233,VIP,1200000,Da thue
+P234,VIP,2500000,Da thue
+P235,Deluxe,1200000,Da thue
+P236,VIP,750000,Trong
+P237,Standard,2500000,Trong
+P238,Deluxe,500000,Da thue
+P239,VIP,2500000,Trong
+P240,Deluxe,2500000,Trong
+P241,Deluxe,750000,Trong
+P242,Standard,750000,Trong
+P243,VIP,500000,Da thue
+P244,Deluxe,1200000,Trong
+P245,Standard,750000,Trong
+P246,Deluxe,750000,Da thue
+P247,Deluxe,2500000,Da thue
+P248,VIP,2500000,Trong
+P249,Deluxe,750000,Da thue
+P250,Deluxe,500000,Da thue
+P251,Standard,500000,Da thue
+P252,Deluxe,750000,Da thue
+P253,Deluxe,500000,Da thue
+P254,VIP,500000,Da thue
+P255,Standard,2500000,Trong
+P256,Deluxe,500000,Trong
+P257,Deluxe,1200000,Da thue
+P258,Deluxe,500000,Trong
+P259,Standard,750000,Da thue
+P260,Standard,500000,Trong
+P261,VIP,750000,Trong
+P262,Standard,2500000,Trong
+P263,Standard,2500000,Trong
+P264,Standard,750000,Trong
+P265,Deluxe,1200000,Trong
+P266,Deluxe,500000,Da thue
+P267,Standard,750000,Trong
+P268,Deluxe,2500000,Da thue
+P269,VIP,750000,Da thue
+P270,Deluxe,500000,Trong
+P271,Standard,2500000,Da thue
+P272,Deluxe,500000,Da thue
+P273,VIP,500000,Trong
+P274,Deluxe,1200000,Trong
+P275,Deluxe,1200000,Da thue
+P276,Standard,750000,Da thue
+P277,Deluxe,1200000,Trong
+P278,Standard,500000,Trong
+P279,VIP,750000,Da thue
+P280,Deluxe,1200000,Trong
+P281,Standard,750000,Da thue
+P282,VIP,750000,Da thue
+P283,VIP,2500000,Trong
+P284,Standard,500000,Trong
+P285,VIP,750000,Da thue
+P286,Standard,500000,Da thue
+P287,Deluxe,500000,Da thue
+P288,Deluxe,750000,Da thue
+P289,VIP,500000,Da thue
+P290,Deluxe,500000,Da thue
+P291,Deluxe,2500000,Trong
+P292,Deluxe,2500000,Trong
+P293,Standard,1200000,Trong
+P294,VIP,2500000,Trong
+P295,VIP,750000,Trong
+P296,VIP,500000,Trong
+P297,VIP,500000,Da thue
+P298,Standard,500000,Trong
+P299,VIP,1200000,Trong
+P300,Deluxe,2500000,Trong
+P301,Standard,750000,Trong
+P302,VIP,750000,Da thue
+P303,Standard,500000,Da thue
+P304,Deluxe,500000,Trong
+P305,VIP,1200000,Trong
+P306,Standard,500000,Da thue
+P307,VIP,500000,Trong
+P308,VIP,2500000,Trong
+P309,VIP,1200000,Da thue
+P310,VIP,500000,Da thue
+P311,Deluxe,500000,Da thue
+P312,Deluxe,750000,Trong
+P313,Deluxe,750000,Da thue
+P314,Standard,2500000,Da thue
+P315,Deluxe,750000,Da thue
+P316,Standard,2500000,Da thue
+P317,VIP,750000,Trong
+P318,Standard,1200000,Trong
+P319,VIP,750000,Da thue
+P320,Deluxe,1200000,Da thue
+P321,VIP,1200000,Da thue
+P322,Standard,2500000,Da thue
+P323,VIP,750000,Da thue
+P324,Deluxe,750000,Da thue
+P325,Deluxe,2500000,Da thue
+P326,Standard,1200000,Trong
+P327,Standard,1200000,Trong
+P328,Standard,1200000,Da thue
+P329,Deluxe,1200000,Trong
+P330,Standard,750000,Da thue
+P331,VIP,2500000,Trong
+P332,Deluxe,500000,Da thue
+P333,VIP,750000,Da thue
+P334,Deluxe,750000,Trong
+P335,VIP,2500000,Da thue
+P336,Standard,750000,Da thue
+P337,Deluxe,500000,Da thue
+P338,VIP,500000,Da thue
+P339,Standard,750000,Da thue
+P340,Standard,1200000,Da thue
+P341,Standard,750000,Trong
+P342,Standard,750000,Da thue
+P343,Standard,1200000,Trong
+P344,Deluxe,1200000,Da thue
+P345,VIP,1200000,Da thue
+P346,Standard,750000,Da thue
+P347,Standard,1200000,Da thue
+P348,Deluxe,750000,Trong
+P349,VIP,500000,Trong
+P350,VIP,2500000,Da thue
+P351,Deluxe,2500000,Da thue
+P352,VIP,500000,Da thue
+P353,Standard,750000,Da thue
+P354,VIP,1200000,Trong
+P355,Standard,1200000,Trong
+P356,VIP,1200000,Da thue
+P357,Standard,500000,Trong
+P358,VIP,2500000,Da thue
+P359,Standard,500000,Trong
+P360,Standard,2500000,Trong
+P361,VIP,500000,Da thue
+P362,Standard,1200000,Da thue
+P363,Deluxe,500000,Da thue
+P364,VIP,2500000,Da thue
+P365,Deluxe,1200000,Da thue
+P366,VIP,2500000,Da thue
+P367,Standard,500000,Da thue
+P368,Deluxe,750000,Trong
+P369,Standard,500000,Da thue
+P370,Deluxe,2500000,Da thue
+P371,Deluxe,1200000,Trong
+P372,VIP,1200000,Trong
+P373,Deluxe,2500000,Trong
+P374,VIP,2500000,Trong
+P375,Standard,2500000,Da thue
+P376,Deluxe,1200000,Trong
+P377,Deluxe,750000,Trong
+P378,Standard,750000,Trong
+P379,VIP,2500000,Trong
+P380,Deluxe,2500000,Trong
+P381,Deluxe,500000,Da thue
+P382,Standard,500000,Trong
+P383,Deluxe,1200000,Trong
+P384,Standard,1200000,Da thue
+P385,Standard,1200000,Trong
+P386,Deluxe,500000,Trong
+P387,Deluxe,750000,Trong
+P388,VIP,1200000,Da thue
+P389,Standard,750000,Da thue
+P390,Standard,2500000,Da thue
+P391,VIP,500000,Da thue
+P392,Standard,500000,Trong
+P393,Standard,750000,Trong
+P394,Standard,1200000,Trong
+P395,Standard,500000,Trong
+P396,VIP,750000,Trong
+P397,Deluxe,750000,Da thue
+P398,Deluxe,500000,Trong
+P399,Standard,750000,Da thue
+P400,Standard,500000,Da thue
+P401,Standard,1200000,Trong
+P402,Deluxe,750000,Da thue
+P403,VIP,500000,Da thue
+P404,Deluxe,750000,Da thue
+P405,Deluxe,2500000,Da thue
+P406,Standard,750000,Da thue
+P407,VIP,750000,Trong
+P408,Deluxe,2500000,Da thue
+P409,Deluxe,1200000,Da thue
+P410,VIP,500000,Trong
+P411,VIP,2500000,Da thue
+P412,Deluxe,500000,Trong
+P413,Deluxe,750000,Da thue
+P414,Deluxe,2500000,Da thue
+P415,Standard,1200000,Da thue
+P416,VIP,1200000,Da thue
+P417,VIP,500000,Trong
+P418,Deluxe,750000,Da thue
+P419,Deluxe,750000,Da thue
+P420,VIP,2500000,Trong
+P421,Deluxe,1200000,Da thue
+P422,Standard,1200000,Da thue
+P423,Standard,1200000,Trong
+P424,Standard,1200000,Trong
+P425,Standard,500000,Da thue
+P426,Deluxe,2500000,Trong
+P427,Standard,1200000,Trong
+P428,Deluxe,750000,Trong
+P429,Standard,750000,Trong
+P430,Standard,1200000,Trong
+P431,Standard,500000,Da thue
+P432,Deluxe,750000,Da thue
+P433,Standard,750000,Trong
+P434,VIP,500000,Da thue
+P435,VIP,2500000,Trong
+P436,Deluxe,500000,Trong
+P437,Deluxe,1200000,Trong
+P438,Standard,500000,Trong
+P439,Deluxe,2500000,Trong
+P440,Standard,2500000,Trong
+P441,Standard,1200000,Trong
+P442,Deluxe,1200000,Da thue
+P443,Deluxe,2500000,Da thue
+P444,Deluxe,500000,Trong
+P445,Standard,500000,Da thue
+P446,VIP,500000,Da thue
+P447,Standard,500000,Da thue
+P448,VIP,500000,Da thue
+P449,Deluxe,750000,Trong
+P450,Deluxe,750000,Da thue
+P451,Standard,500000,Da thue
+P452,Deluxe,2500000,Da thue
+P453,VIP,2500000,Trong
+P454,Deluxe,750000,Da thue
+P455,Standard,2500000,Da thue
+P456,Standard,500000,Trong
+P457,VIP,750000,Trong
+P458,Deluxe,2500000,Da thue
+P459,VIP,1200000,Da thue
+P460,Standard,2500000,Trong
+P461,Deluxe,750000,Da thue
+P462,Deluxe,1200000,Trong
+P463,Standard,500000,Da thue
+P464,Deluxe,1200000,Trong
+P465,Deluxe,2500000,Trong
+P466,Deluxe,750000,Da thue
+P467,Standard,2500000,Trong
+P468,Standard,2500000,Da thue
+P469,Standard,2500000,Da thue
+P470,VIP,500000,Da thue
+P471,Standard,500000,Trong
+P472,Standard,750000,Da thue
+P473,Deluxe,750000,Da thue
+P474,Deluxe,1200000,Da thue
+P475,Standard,1200000,Da thue
+P476,Standard,1200000,Trong
+P477,Standard,750000,Trong
+P478,Standard,1200000,Trong
+P479,Deluxe,500000,Trong
+P480,Deluxe,750000,Da thue
+P481,Standard,1200000,Da thue
+P482,VIP,1200000,Trong
+P483,Standard,1200000,Trong
+P484,Deluxe,500000,Da thue
+P485,Deluxe,750000,Da thue
+P486,VIP,1200000,Trong
+P487,Standard,500000,Trong
+P488,Deluxe,2500000,Trong
+P489,Standard,1200000,Da thue
+P490,Standard,750000,Trong
+P491,Deluxe,500000,Trong
+P492,Deluxe,1200000,Trong
+P493,Deluxe,750000,Trong
+P494,VIP,750000,Da thue
+P495,Deluxe,500000,Trong
+P496,Standard,500000,Da thue
+P497,Deluxe,500000,Da thue
+P498,Deluxe,750000,Da thue
+P499,Standard,500000,Trong
+P500,VIP,500000,Trong
